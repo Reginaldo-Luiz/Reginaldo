@@ -17,9 +17,7 @@
   <img align="center" alt="Reginaldo-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
 </div>
 
-alt="Reginald-Js"
-alt="Reginald-HTML"
-alt="Reginald-CSS"
+
 
 
 
